@@ -1,0 +1,121 @@
+product_id,product_name,category,price,stock_quantity,description
+1,Smartphone,Electronics,8148,58,High quality smartphone in electronics category
+2,Laptop,Electronics,17237,19,High quality laptop in electronics category
+3,Tablet,Electronics,23683,98,High quality tablet in electronics category
+4,Headphones,Electronics,23390,4,High quality headphones in electronics category
+5,Smart Watch,Electronics,29083,0,High quality smart watch in electronics category
+6,Bluetooth Speaker,Electronics,40531,5,High quality bluetooth speaker in electronics category
+7,Power Bank,Electronics,21023,4,High quality power bank in electronics category
+8,USB Cable,Electronics,1910,85,High quality usb cable in electronics category
+9,Wireless Mouse,Electronics,1970,93,High quality wireless mouse in electronics category
+10,Keyboard,Electronics,42674,0,High quality keyboard in electronics category
+11,T-Shirt,Clothing,28370,0,High quality t-shirt in clothing category
+12,Jeans,Clothing,12635,2,High quality jeans in clothing category
+13,Shirt,Clothing,6574,0,High quality shirt in clothing category
+14,Dress,Clothing,20572,0,High quality dress in clothing category
+15,Kurta,Clothing,17890,37,High quality kurta in clothing category
+16,Saree,Clothing,19556,75,High quality saree in clothing category
+17,Jacket,Clothing,18150,3,High quality jacket in clothing category
+18,Sweater,Clothing,35138,5,High quality sweater in clothing category
+19,Shorts,Clothing,33888,0,High quality shorts in clothing category
+20,Leggings,Clothing,22713,3,High quality leggings in clothing category
+21,Cookware Set,Home & Kitchen,23035,19,High quality cookware set in home & kitchen category
+22,Dinner Set,Home & Kitchen,5705,71,High quality dinner set in home & kitchen category
+23,Coffee Maker,Home & Kitchen,30320,82,High quality coffee maker in home & kitchen category
+24,Blender,Home & Kitchen,28129,17,High quality blender in home & kitchen category
+25,Microwave,Home & Kitchen,35619,87,High quality microwave in home & kitchen category
+26,Air Fryer,Home & Kitchen,36610,1,High quality air fryer in home & kitchen category
+27,Pressure Cooker,Home & Kitchen,17891,3,High quality pressure cooker in home & kitchen category
+28,Cutlery Set,Home & Kitchen,9785,93,High quality cutlery set in home & kitchen category
+29,Storage Container,Home & Kitchen,6342,96,High quality storage container in home & kitchen category
+30,Water Bottle,Home & Kitchen,1764,15,High quality water bottle in home & kitchen category
+31,Novel,Books,17036,4,High quality novel in books category
+32,Textbook,Books,5536,17,High quality textbook in books category
+33,Biography,Books,48892,28,High quality biography in books category
+34,Cookbook,Books,2903,5,High quality cookbook in books category
+35,Comic Book,Books,38645,0,High quality comic book in books category
+36,Dictionary,Books,23858,0,High quality dictionary in books category
+37,Atlas,Books,13727,13,High quality atlas in books category
+38,Poetry Book,Books,17205,0,High quality poetry book in books category
+39,Self-Help,Books,139,5,High quality self-help in books category
+40,History Book,Books,6734,17,High quality history book in books category
+41,Cricket Bat,Sports & Outdoors,9171,67,High quality cricket bat in sports & outdoors category
+42,Football,Sports & Outdoors,37227,2,High quality football in sports & outdoors category
+43,Badminton Racket,Sports & Outdoors,42085,0,High quality badminton racket in sports & outdoors category
+44,Yoga Mat,Sports & Outdoors,23183,0,High quality yoga mat in sports & outdoors category
+45,Dumbbells,Sports & Outdoors,27546,0,High quality dumbbells in sports & outdoors category
+46,Tennis Ball,Sports & Outdoors,36006,99,High quality tennis ball in sports & outdoors category
+47,Cycling Helmet,Sports & Outdoors,14565,15,High quality cycling helmet in sports & outdoors category
+48,Running Shoes,Sports & Outdoors,5231,4,High quality running shoes in sports & outdoors category
+49,Gym Bag,Sports & Outdoors,42843,0,High quality gym bag in sports & outdoors category
+50,Water Bottle,Sports & Outdoors,12155,4,High quality water bottle in sports & outdoors category
+51,Face Cream,Beauty & Personal Care,36229,18,High quality face cream in beauty & personal care category
+52,Shampoo,Beauty & Personal Care,30709,14,High quality shampoo in beauty & personal care category
+53,Soap,Beauty & Personal Care,48768,9,High quality soap in beauty & personal care category
+54,Perfume,Beauty & Personal Care,41951,1,High quality perfume in beauty & personal care category
+55,Lipstick,Beauty & Personal Care,7608,3,High quality lipstick in beauty & personal care category
+56,Sunscreen,Beauty & Personal Care,5154,0,High quality sunscreen in beauty & personal care category
+57,Hair Oil,Beauty & Personal Care,242,3,High quality hair oil in beauty & personal care category
+58,Toothpaste,Beauty & Personal Care,18264,0,High quality toothpaste in beauty & personal care category
+59,Face Wash,Beauty & Personal Care,17501,17,High quality face wash in beauty & personal care category
+60,Body Lotion,Beauty & Personal Care,23619,19,High quality body lotion in beauty & personal care category
+61,Action Figure,Toys & Games,39634,0,High quality action figure in toys & games category
+62,Board Game,Toys & Games,35851,0,High quality board game in toys & games category
+63,Puzzle,Toys & Games,9461,13,High quality puzzle in toys & games category
+64,Remote Car,Toys & Games,16437,0,High quality remote car in toys & games category
+65,Doll,Toys & Games,18540,33,High quality doll in toys & games category
+66,Building Blocks,Toys & Games,8250,14,High quality building blocks in toys & games category
+67,Chess Set,Toys & Games,13167,0,High quality chess set in toys & games category
+68,Playing Cards,Toys & Games,21253,17,High quality playing cards in toys & games category
+69,Rubik's Cube,Toys & Games,44949,3,High quality rubik's cube in toys & games category
+70,Soft Toy,Toys & Games,29908,9,High quality soft toy in toys & games category
+71,Car Cover,Automotive,33760,65,High quality car cover in automotive category
+72,Floor Mat,Automotive,14363,0,High quality floor mat in automotive category
+73,Car Charger,Automotive,16620,36,High quality car charger in automotive category
+74,Air Freshener,Automotive,27266,81,High quality air freshener in automotive category
+75,Tyre Pressure Gauge,Automotive,23056,20,High quality tyre pressure gauge in automotive category
+76,Jump Starter,Automotive,21582,12,High quality jump starter in automotive category
+77,Car Vacuum,Automotive,1750,10,High quality car vacuum in automotive category
+78,Dashboard Camera,Automotive,32964,0,High quality dashboard camera in automotive category
+79,Seat Cover,Automotive,32644,19,High quality seat cover in automotive category
+80,Steering Cover,Automotive,39077,0,High quality steering cover in automotive category
+81,Protein Powder,Health & Fitness,46172,64,High quality protein powder in health & fitness category
+82,Vitamins,Health & Fitness,19856,73,High quality vitamins in health & fitness category
+83,Weighing Scale,Health & Fitness,18523,89,High quality weighing scale in health & fitness category
+84,Blood Pressure Monitor,Health & Fitness,2398,0,High quality blood pressure monitor in health & fitness category
+85,Thermometer,Health & Fitness,25347,0,High quality thermometer in health & fitness category
+86,First Aid Kit,Health & Fitness,9053,20,High quality first aid kit in health & fitness category
+87,Massage Oil,Health & Fitness,30776,8,High quality massage oil in health & fitness category
+88,Knee Support,Health & Fitness,17935,4,High quality knee support in health & fitness category
+89,Wrist Band,Health & Fitness,24546,1,High quality wrist band in health & fitness category
+90,Resistance Bands,Health & Fitness,20116,63,High quality resistance bands in health & fitness category
+91,Rice,Grocery,27765,0,High quality rice in grocery category
+92,Wheat Flour,Grocery,31569,0,High quality wheat flour in grocery category
+93,Sugar,Grocery,12021,7,High quality sugar in grocery category
+94,Salt,Grocery,20823,0,High quality salt in grocery category
+95,Cooking Oil,Grocery,47613,1,High quality cooking oil in grocery category
+96,Tea,Grocery,33498,88,High quality tea in grocery category
+97,Coffee,Grocery,15038,20,High quality coffee in grocery category
+98,Biscuits,Grocery,18209,17,High quality biscuits in grocery category
+99,Chocolate,Grocery,16455,4,High quality chocolate in grocery category
+100,Spices,Grocery,35360,5,High quality spices in grocery category
+101,Chair,Furniture,33191,14,High quality chair in furniture category
+102,Table,Furniture,25997,94,High quality table in furniture category
+103,Sofa,Furniture,38539,51,High quality sofa in furniture category
+104,Bed,Furniture,30523,4,High quality bed in furniture category
+105,Wardrobe,Furniture,36694,4,High quality wardrobe in furniture category
+106,Bookshelf,Furniture,3015,5,High quality bookshelf in furniture category
+107,Dining Set,Furniture,31131,0,High quality dining set in furniture category
+108,Office Desk,Furniture,19545,17,High quality office desk in furniture category
+109,Stool,Furniture,5732,14,High quality stool in furniture category
+110,Cabinet,Furniture,12079,0,High quality cabinet in furniture category
+111,Gold Ring,Jewelry,28957,0,High quality gold ring in jewelry category
+112,Silver Necklace,Jewelry,16179,0,High quality silver necklace in jewelry category
+113,Earrings,Jewelry,26773,0,High quality earrings in jewelry category
+114,Bracelet,Jewelry,6576,92,High quality bracelet in jewelry category
+115,Anklet,Jewelry,1946,0,High quality anklet in jewelry category
+116,Pendant,Jewelry,13382,2,High quality pendant in jewelry category
+117,Bangle,Jewelry,7986,79,High quality bangle in jewelry category
+118,Chain,Jewelry,12861,0,High quality chain in jewelry category
+119,Nose Pin,Jewelry,42467,11,High quality nose pin in jewelry category
+120,Toe Ring,Jewelry,17892,39,High quality toe ring in jewelry category

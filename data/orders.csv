@@ -1,0 +1,501 @@
+order_id,customer_id,order_date,status,shipping_city,shipping_state,shipping_pincode
+1,193,2025-01-18,Delivered,Faridabad,Karnataka,221863
+2,169,2025-08-05,Returned,Delhi,Maharashtra,868098
+3,159,2025-03-18,Cancelled,Patna,Karnataka,859843
+4,175,2025-09-27,Delivered,Rajkot,Tamil Nadu,647310
+5,89,2025-09-27,Delivered,Gwalior,Maharashtra,587345
+6,122,2025-04-10,Delivered,Jaipur,Tamil Nadu,737302
+7,128,2025-07-27,Shipped,Srinagar,Karnataka,652157
+8,95,2025-06-01,Processing,Kolkata,Tamil Nadu,385785
+9,139,2025-05-06,Processing,Madurai,Karnataka,518041
+10,88,2025-10-26,Returned,Bangalore,Maharashtra,927435
+11,130,2025-04-06,Delivered,Nagpur,Tamil Nadu,582254
+12,82,2025-02-12,Shipped,Jaipur,West Bengal,585311
+13,122,2025-06-13,Delivered,Vadodara,Tamil Nadu,917200
+14,78,2025-01-26,Delivered,Srinagar,Tamil Nadu,606676
+15,97,2025-07-19,Processing,Nashik,Karnataka,175769
+16,158,2025-02-28,Delivered,Srinagar,Tamil Nadu,329070
+17,110,2025-04-26,Shipped,Mumbai,Maharashtra,841145
+18,170,2025-06-10,Delivered,Jaipur,Delhi,466602
+19,38,2025-08-09,Shipped,Jabalpur,Delhi,880696
+20,124,2024-12-06,Delivered,Chennai,Maharashtra,409322
+21,52,2024-12-05,Delivered,Jaipur,Maharashtra,673628
+22,58,2025-11-11,Delivered,Rajkot,Delhi,885139
+23,92,2025-05-28,Shipped,Guwahati,Tamil Nadu,694293
+24,158,2025-02-25,Shipped,Mumbai,Tamil Nadu,295606
+25,197,2025-04-23,Shipped,Nashik,Karnataka,466097
+26,103,2025-02-12,Delivered,Madurai,Maharashtra,188721
+27,28,2025-07-14,Shipped,Coimbatore,Delhi,163544
+28,143,2025-09-25,Pending,Agra,Karnataka,411706
+29,56,2025-01-08,Delivered,Madurai,Karnataka,128075
+30,72,2025-08-17,Delivered,Bhopal,Tamil Nadu,416037
+31,199,2025-02-13,Delivered,Thane,Karnataka,818651
+32,88,2025-04-15,Shipped,Nagpur,Delhi,932485
+33,81,2025-02-25,Returned,Delhi,Karnataka,262166
+34,200,2025-08-11,Pending,Raipur,Tamil Nadu,833132
+35,122,2025-05-28,Delivered,Kanpur,Maharashtra,946524
+36,144,2025-05-25,Delivered,Faridabad,Maharashtra,895233
+37,124,2025-02-26,Delivered,Bhopal,Tamil Nadu,652728
+38,10,2025-08-04,Shipped,Agra,Tamil Nadu,533146
+39,109,2025-06-10,Shipped,Indore,Karnataka,414098
+40,119,2024-11-18,Delivered,Patna,Delhi,575923
+41,125,2025-03-31,Delivered,Gwalior,Delhi,541244
+42,166,2025-01-15,Processing,Guwahati,Karnataka,468067
+43,187,2025-03-10,Shipped,Mumbai,Tamil Nadu,304608
+44,65,2025-08-20,Delivered,Pune,West Bengal,907738
+45,181,2024-11-26,Delivered,Coimbatore,Tamil Nadu,145071
+46,4,2025-07-15,Processing,Vadodara,West Bengal,959228
+47,81,2025-02-11,Delivered,Guwahati,Maharashtra,880378
+48,116,2025-04-27,Cancelled,Delhi,Tamil Nadu,149161
+49,129,2025-01-20,Processing,Thane,Delhi,891012
+50,133,2024-11-17,Returned,Rajkot,Karnataka,108597
+51,171,2025-07-16,Delivered,Patna,West Bengal,303684
+52,19,2025-07-17,Delivered,Varanasi,Karnataka,151862
+53,7,2025-08-12,Delivered,Jodhpur,Karnataka,334623
+54,120,2024-11-25,Delivered,Thane,Maharashtra,987904
+55,31,2025-04-25,Delivered,Allahabad,Karnataka,947673
+56,94,2025-10-26,Shipped,Indore,Tamil Nadu,148961
+57,111,2025-10-28,Processing,Bhopal,West Bengal,554844
+58,139,2024-12-26,Shipped,Coimbatore,Karnataka,337664
+59,97,2025-07-21,Delivered,Amritsar,Delhi,231028
+60,46,2025-07-22,Shipped,Gwalior,West Bengal,648836
+61,99,2025-05-23,Delivered,Coimbatore,Maharashtra,247483
+62,53,2025-01-18,Processing,Rajkot,Maharashtra,659114
+63,137,2025-04-20,Delivered,Jodhpur,Tamil Nadu,109186
+64,129,2025-04-04,Pending,Faridabad,Maharashtra,604742
+65,44,2025-07-19,Delivered,Jaipur,Tamil Nadu,414367
+66,125,2025-06-26,Returned,Indore,Karnataka,508281
+67,18,2025-01-22,Delivered,Nagpur,Delhi,422862
+68,134,2025-05-24,Cancelled,Ahmedabad,Maharashtra,941302
+69,117,2025-04-04,Delivered,Gwalior,West Bengal,546572
+70,162,2025-03-09,Shipped,Chandigarh,West Bengal,173271
+71,75,2025-11-13,Processing,Agra,Delhi,720112
+72,102,2025-02-01,Processing,Rajkot,West Bengal,221073
+73,130,2025-10-08,Delivered,Kolkata,Tamil Nadu,793206
+74,138,2025-09-14,Shipped,Amritsar,Karnataka,659415
+75,15,2025-05-09,Delivered,Coimbatore,Maharashtra,483618
+76,69,2025-04-07,Returned,Surat,Karnataka,492059
+77,136,2025-07-07,Delivered,Varanasi,Karnataka,932379
+78,29,2025-08-04,Delivered,Kanpur,Delhi,499807
+79,146,2025-03-13,Delivered,Madurai,West Bengal,102827
+80,199,2025-10-23,Cancelled,Amritsar,Maharashtra,368711
+81,111,2025-09-25,Processing,Ghaziabad,Tamil Nadu,632856
+82,29,2024-11-26,Delivered,Raipur,Karnataka,522533
+83,5,2025-01-09,Delivered,Allahabad,Maharashtra,536125
+84,66,2025-07-30,Delivered,Srinagar,Karnataka,486599
+85,105,2025-09-23,Delivered,Guwahati,Tamil Nadu,581006
+86,83,2024-11-27,Shipped,Chennai,Maharashtra,530780
+87,36,2024-11-17,Processing,Patna,Maharashtra,811333
+88,164,2025-06-20,Delivered,Bhopal,Karnataka,812728
+89,50,2024-12-27,Shipped,Jabalpur,Tamil Nadu,836321
+90,192,2025-10-21,Delivered,Vadodara,Karnataka,878989
+91,182,2025-06-23,Delivered,Mumbai,Delhi,827383
+92,49,2025-02-08,Cancelled,Srinagar,Karnataka,807603
+93,153,2025-01-05,Processing,Gwalior,Delhi,157573
+94,150,2025-01-15,Delivered,Nashik,Delhi,767873
+95,133,2025-04-08,Delivered,Mumbai,West Bengal,913293
+96,97,2025-01-23,Shipped,Raipur,Karnataka,498170
+97,53,2025-05-07,Shipped,Jaipur,Tamil Nadu,607036
+98,119,2025-04-19,Returned,Patna,West Bengal,818926
+99,147,2025-08-18,Delivered,Rajkot,Delhi,832619
+100,137,2024-12-18,Delivered,Gwalior,West Bengal,506502
+101,70,2025-04-17,Delivered,Bhopal,Karnataka,267975
+102,12,2025-02-20,Delivered,Vadodara,Delhi,890055
+103,15,2025-10-18,Delivered,Bangalore,Maharashtra,985751
+104,160,2025-09-29,Delivered,Delhi,Delhi,548162
+105,144,2024-12-28,Shipped,Jabalpur,Karnataka,983345
+106,148,2025-05-27,Delivered,Visakhapatnam,Maharashtra,488212
+107,81,2024-12-26,Delivered,Indore,Maharashtra,998383
+108,189,2024-12-07,Returned,Thane,Tamil Nadu,981365
+109,168,2025-02-26,Delivered,Madurai,West Bengal,797964
+110,175,2025-10-26,Delivered,Nashik,Delhi,162878
+111,73,2025-03-06,Processing,Amritsar,West Bengal,117124
+112,166,2025-03-24,Shipped,Surat,Maharashtra,351826
+113,31,2025-06-24,Shipped,Jodhpur,West Bengal,827267
+114,123,2025-02-02,Cancelled,Faridabad,West Bengal,745098
+115,94,2025-03-08,Delivered,Kolkata,West Bengal,956619
+116,80,2025-06-24,Delivered,Chennai,Tamil Nadu,317335
+117,114,2025-09-22,Shipped,Ludhiana,West Bengal,631603
+118,146,2025-06-11,Shipped,Delhi,Delhi,617320
+119,164,2025-07-10,Shipped,Faridabad,West Bengal,508237
+120,138,2025-04-26,Delivered,Ghaziabad,Delhi,883610
+121,129,2025-08-01,Processing,Varanasi,Maharashtra,645990
+122,137,2025-05-24,Delivered,Mumbai,Maharashtra,718466
+123,85,2025-09-16,Delivered,Chennai,Delhi,592140
+124,184,2025-04-11,Delivered,Amritsar,West Bengal,478547
+125,59,2025-02-12,Cancelled,Jabalpur,West Bengal,172815
+126,67,2025-02-22,Shipped,Thane,Karnataka,102220
+127,53,2025-07-21,Delivered,Ludhiana,Maharashtra,233326
+128,95,2025-04-07,Delivered,Surat,Karnataka,599484
+129,23,2024-12-08,Processing,Kolkata,Tamil Nadu,768661
+130,154,2025-07-11,Delivered,Kolkata,Delhi,606105
+131,11,2025-09-13,Delivered,Visakhapatnam,Maharashtra,552340
+132,16,2025-04-29,Processing,Ludhiana,West Bengal,783233
+133,61,2025-10-21,Processing,Gwalior,Karnataka,381553
+134,73,2025-02-28,Delivered,Varanasi,Karnataka,981016
+135,59,2025-05-04,Delivered,Delhi,Delhi,214582
+136,9,2025-06-23,Processing,Nashik,Maharashtra,891260
+137,145,2025-09-09,Delivered,Rajkot,Tamil Nadu,497140
+138,137,2025-03-22,Delivered,Allahabad,Maharashtra,316605
+139,171,2024-11-18,Shipped,Visakhapatnam,Delhi,663306
+140,61,2025-10-05,Delivered,Agra,Maharashtra,843549
+141,37,2025-05-03,Delivered,Vadodara,Tamil Nadu,357923
+142,189,2025-03-03,Processing,Coimbatore,West Bengal,508419
+143,137,2025-09-15,Delivered,Vijayawada,Karnataka,438121
+144,125,2025-05-17,Delivered,Ghaziabad,Karnataka,330406
+145,196,2025-09-17,Delivered,Ahmedabad,Delhi,665057
+146,91,2025-06-15,Delivered,Guwahati,West Bengal,914220
+147,49,2025-01-07,Shipped,Bhopal,Maharashtra,997565
+148,90,2025-07-01,Delivered,Madurai,Delhi,933048
+149,146,2025-02-11,Cancelled,Rajkot,Karnataka,420446
+150,86,2025-09-03,Processing,Meerut,Karnataka,828170
+151,118,2025-02-20,Cancelled,Ludhiana,Tamil Nadu,640133
+152,41,2024-11-23,Delivered,Varanasi,West Bengal,856922
+153,69,2025-04-09,Shipped,Chennai,Maharashtra,976951
+154,21,2025-04-24,Shipped,Pune,Tamil Nadu,402664
+155,150,2025-10-21,Delivered,Varanasi,West Bengal,496698
+156,189,2025-04-08,Pending,Pune,Maharashtra,391675
+157,54,2025-10-10,Delivered,Faridabad,Tamil Nadu,670192
+158,79,2025-05-01,Delivered,Bangalore,West Bengal,938539
+159,164,2025-03-18,Delivered,Srinagar,West Bengal,221940
+160,88,2025-01-19,Processing,Nagpur,West Bengal,360685
+161,186,2025-04-11,Delivered,Patna,Tamil Nadu,259035
+162,123,2024-12-14,Processing,Bangalore,Tamil Nadu,494890
+163,163,2025-10-11,Shipped,Faridabad,Maharashtra,717273
+164,127,2025-09-16,Processing,Pune,Tamil Nadu,734705
+165,158,2025-04-24,Delivered,Delhi,Maharashtra,714360
+166,82,2025-09-19,Delivered,Hyderabad,Maharashtra,665114
+167,49,2025-02-17,Shipped,Faridabad,Delhi,268427
+168,146,2025-03-04,Pending,Ghaziabad,Karnataka,986002
+169,138,2025-11-05,Delivered,Thane,Delhi,891927
+170,145,2025-06-17,Delivered,Thane,Karnataka,271829
+171,122,2025-06-15,Delivered,Kolkata,Delhi,738950
+172,18,2025-09-19,Delivered,Raipur,Karnataka,748504
+173,199,2025-07-20,Delivered,Bangalore,Karnataka,216583
+174,187,2025-01-16,Processing,Chandigarh,Maharashtra,440383
+175,35,2025-08-26,Delivered,Ludhiana,Karnataka,822720
+176,159,2024-12-29,Delivered,Vijayawada,Maharashtra,366766
+177,193,2024-12-09,Processing,Ludhiana,Delhi,253520
+178,144,2024-11-24,Delivered,Agra,Delhi,271115
+179,4,2025-08-16,Delivered,Kolkata,West Bengal,735273
+180,176,2025-02-04,Delivered,Lucknow,West Bengal,655180
+181,194,2025-03-21,Delivered,Meerut,Maharashtra,109629
+182,58,2024-12-23,Delivered,Lucknow,Delhi,562169
+183,114,2025-04-01,Delivered,Lucknow,Delhi,465862
+184,175,2025-08-29,Delivered,Ludhiana,Tamil Nadu,860654
+185,138,2025-07-08,Delivered,Indore,Delhi,144321
+186,182,2025-01-21,Delivered,Agra,Tamil Nadu,947594
+187,46,2025-04-04,Delivered,Kanpur,Maharashtra,287555
+188,40,2025-02-15,Delivered,Patna,Tamil Nadu,603892
+189,124,2025-10-31,Shipped,Patna,Tamil Nadu,859517
+190,121,2025-03-17,Delivered,Vijayawada,Tamil Nadu,386866
+191,176,2025-01-20,Returned,Kolkata,Karnataka,564957
+192,84,2025-07-28,Delivered,Ahmedabad,West Bengal,772508
+193,98,2025-03-14,Delivered,Nashik,Maharashtra,226806
+194,43,2024-11-13,Delivered,Lucknow,Karnataka,913632
+195,154,2025-03-17,Delivered,Vijayawada,Delhi,789203
+196,27,2025-04-22,Delivered,Ghaziabad,Maharashtra,873254
+197,20,2025-05-09,Delivered,Jabalpur,Delhi,698708
+198,185,2025-05-18,Delivered,Agra,Delhi,156921
+199,131,2024-12-07,Processing,Kolkata,West Bengal,349219
+200,160,2025-03-17,Delivered,Ludhiana,Karnataka,114016
+201,131,2025-05-29,Shipped,Nashik,Delhi,411185
+202,96,2025-09-10,Delivered,Coimbatore,Karnataka,994705
+203,184,2025-10-03,Delivered,Jabalpur,Karnataka,357929
+204,48,2025-05-17,Delivered,Coimbatore,Delhi,820499
+205,195,2025-01-24,Cancelled,Rajkot,Delhi,742723
+206,69,2025-10-19,Delivered,Jabalpur,Karnataka,600053
+207,35,2024-12-09,Returned,Rajkot,Karnataka,773802
+208,121,2025-09-26,Processing,Srinagar,West Bengal,741709
+209,194,2025-05-18,Delivered,Faridabad,Tamil Nadu,705947
+210,15,2024-12-08,Shipped,Bhopal,West Bengal,649515
+211,12,2024-11-16,Delivered,Jabalpur,Tamil Nadu,466601
+212,58,2025-05-29,Delivered,Kolkata,Delhi,681887
+213,125,2025-04-23,Delivered,Vijayawada,Tamil Nadu,421100
+214,126,2025-08-05,Delivered,Kanpur,Maharashtra,599260
+215,23,2025-05-12,Delivered,Meerut,Maharashtra,618871
+216,181,2025-09-19,Delivered,Varanasi,Karnataka,861557
+217,101,2025-05-06,Delivered,Hyderabad,Maharashtra,731521
+218,43,2025-11-12,Delivered,Vadodara,West Bengal,662708
+219,17,2025-04-06,Processing,Coimbatore,Karnataka,438687
+220,6,2025-07-16,Pending,Faridabad,Maharashtra,568069
+221,66,2025-04-02,Shipped,Raipur,Delhi,893064
+222,134,2025-03-05,Processing,Thane,Maharashtra,384223
+223,131,2025-04-10,Returned,Rajkot,West Bengal,672437
+224,60,2025-06-08,Shipped,Visakhapatnam,Delhi,135444
+225,166,2025-01-21,Delivered,Srinagar,West Bengal,773403
+226,27,2025-04-14,Delivered,Gwalior,Maharashtra,151182
+227,85,2024-11-16,Delivered,Thane,West Bengal,242691
+228,154,2025-03-12,Delivered,Surat,Delhi,637343
+229,75,2025-03-21,Delivered,Nashik,Delhi,582307
+230,74,2025-01-03,Delivered,Vijayawada,Tamil Nadu,369691
+231,143,2024-11-28,Delivered,Nagpur,Karnataka,525825
+232,69,2025-05-24,Shipped,Raipur,Maharashtra,293445
+233,113,2025-02-27,Delivered,Gwalior,Karnataka,793869
+234,193,2025-02-17,Delivered,Nagpur,West Bengal,447695
+235,186,2025-09-19,Delivered,Guwahati,Delhi,417540
+236,169,2025-08-23,Delivered,Raipur,Maharashtra,273756
+237,17,2025-06-14,Delivered,Agra,Tamil Nadu,144869
+238,158,2025-06-09,Delivered,Indore,Delhi,961158
+239,172,2025-05-23,Processing,Ghaziabad,Tamil Nadu,940709
+240,104,2025-07-07,Delivered,Nashik,Maharashtra,604457
+241,150,2025-09-25,Delivered,Bhopal,Delhi,403612
+242,139,2024-12-27,Delivered,Varanasi,West Bengal,417861
+243,126,2025-11-12,Shipped,Chennai,Delhi,171007
+244,114,2025-03-20,Delivered,Jaipur,Maharashtra,691057
+245,68,2025-11-13,Shipped,Delhi,Tamil Nadu,646297
+246,199,2025-10-27,Cancelled,Rajkot,Delhi,205274
+247,6,2025-08-09,Processing,Ludhiana,Maharashtra,137523
+248,6,2024-12-25,Delivered,Kolkata,Delhi,391353
+249,147,2025-01-24,Delivered,Thane,West Bengal,839847
+250,25,2025-09-01,Cancelled,Hyderabad,Karnataka,747873
+251,122,2025-03-27,Delivered,Kolkata,Maharashtra,455644
+252,64,2025-01-03,Delivered,Surat,Maharashtra,812998
+253,114,2024-11-13,Delivered,Pune,West Bengal,185227
+254,154,2025-06-13,Delivered,Bangalore,West Bengal,709467
+255,106,2025-01-13,Delivered,Bhopal,Maharashtra,289563
+256,51,2025-06-19,Delivered,Ghaziabad,Karnataka,758770
+257,49,2025-03-11,Delivered,Surat,Karnataka,241228
+258,137,2024-12-27,Delivered,Amritsar,West Bengal,649756
+259,20,2025-11-11,Delivered,Amritsar,Karnataka,356325
+260,25,2025-02-21,Shipped,Rajkot,Maharashtra,763937
+261,27,2025-02-03,Pending,Nashik,Tamil Nadu,493322
+262,18,2025-09-29,Delivered,Visakhapatnam,Karnataka,929908
+263,64,2024-11-13,Delivered,Varanasi,Maharashtra,703966
+264,46,2025-08-24,Delivered,Lucknow,Tamil Nadu,629027
+265,29,2025-01-02,Cancelled,Ludhiana,Maharashtra,739988
+266,34,2025-07-16,Shipped,Coimbatore,West Bengal,830376
+267,173,2025-03-01,Processing,Ludhiana,Tamil Nadu,931663
+268,181,2025-11-10,Delivered,Bangalore,Maharashtra,555538
+269,133,2025-07-23,Processing,Meerut,Maharashtra,259613
+270,86,2025-09-24,Shipped,Amritsar,Delhi,616468
+271,150,2025-05-12,Delivered,Coimbatore,Maharashtra,167128
+272,96,2025-04-18,Delivered,Jodhpur,Karnataka,797307
+273,194,2025-04-18,Delivered,Vadodara,Delhi,486250
+274,49,2025-01-14,Processing,Jodhpur,Maharashtra,207062
+275,106,2025-09-27,Shipped,Surat,Delhi,272062
+276,178,2025-09-11,Processing,Jodhpur,Maharashtra,507042
+277,79,2025-08-06,Delivered,Visakhapatnam,Karnataka,689796
+278,87,2025-06-06,Shipped,Faridabad,West Bengal,832795
+279,192,2025-11-13,Pending,Srinagar,Maharashtra,520728
+280,200,2024-11-13,Cancelled,Kanpur,Tamil Nadu,346254
+281,104,2025-07-26,Delivered,Raipur,Karnataka,391952
+282,90,2025-03-03,Delivered,Ludhiana,Tamil Nadu,690754
+283,103,2025-09-25,Delivered,Indore,Tamil Nadu,625776
+284,23,2025-11-04,Delivered,Meerut,Tamil Nadu,620701
+285,31,2025-08-25,Delivered,Jabalpur,Tamil Nadu,914675
+286,98,2025-07-02,Delivered,Pune,Delhi,967077
+287,62,2025-08-06,Delivered,Varanasi,Karnataka,274267
+288,87,2025-06-10,Delivered,Indore,Delhi,557210
+289,7,2025-08-07,Shipped,Varanasi,Tamil Nadu,724478
+290,159,2025-08-06,Delivered,Ludhiana,West Bengal,619144
+291,95,2025-04-23,Delivered,Mumbai,West Bengal,741943
+292,76,2025-10-30,Processing,Thane,Delhi,981952
+293,16,2025-03-30,Delivered,Rajkot,West Bengal,687070
+294,100,2025-08-10,Delivered,Rajkot,Delhi,118124
+295,167,2025-03-09,Delivered,Madurai,West Bengal,357437
+296,69,2025-08-01,Delivered,Chandigarh,West Bengal,718179
+297,166,2025-01-15,Delivered,Jodhpur,West Bengal,309283
+298,63,2025-04-07,Delivered,Jabalpur,West Bengal,137320
+299,99,2024-12-26,Delivered,Amritsar,Karnataka,327652
+300,26,2025-10-19,Processing,Coimbatore,Maharashtra,534850
+301,35,2025-05-26,Processing,Gwalior,Delhi,531655
+302,183,2025-08-14,Cancelled,Gwalior,Karnataka,382310
+303,67,2025-10-28,Delivered,Jabalpur,Maharashtra,679120
+304,103,2025-05-14,Processing,Nashik,Maharashtra,325489
+305,32,2024-12-15,Delivered,Patna,Tamil Nadu,426690
+306,10,2025-09-17,Processing,Allahabad,Karnataka,229518
+307,127,2025-05-19,Delivered,Nashik,Tamil Nadu,162029
+308,100,2025-06-24,Delivered,Hyderabad,Maharashtra,227918
+309,152,2025-10-05,Delivered,Indore,Karnataka,706551
+310,105,2025-05-03,Returned,Kolkata,Maharashtra,560982
+311,53,2025-10-20,Delivered,Bangalore,West Bengal,837419
+312,51,2025-03-31,Delivered,Meerut,Maharashtra,422200
+313,91,2025-06-12,Returned,Jabalpur,Karnataka,997701
+314,24,2025-01-05,Shipped,Patna,Karnataka,392284
+315,33,2025-01-15,Delivered,Lucknow,West Bengal,558821
+316,37,2025-05-18,Shipped,Raipur,Tamil Nadu,275181
+317,73,2025-10-02,Shipped,Bhopal,Delhi,586053
+318,29,2025-04-28,Shipped,Varanasi,Karnataka,124626
+319,96,2025-09-21,Delivered,Thane,Tamil Nadu,168150
+320,31,2025-01-30,Shipped,Varanasi,West Bengal,984183
+321,159,2025-08-15,Delivered,Raipur,Karnataka,948674
+322,129,2025-07-18,Delivered,Mumbai,West Bengal,589605
+323,41,2024-11-24,Delivered,Bhopal,West Bengal,861789
+324,53,2025-04-07,Delivered,Ludhiana,Karnataka,311879
+325,200,2025-01-15,Delivered,Jabalpur,West Bengal,569980
+326,17,2025-02-01,Processing,Kolkata,Tamil Nadu,234512
+327,122,2025-10-13,Delivered,Nashik,West Bengal,426883
+328,46,2025-08-14,Returned,Allahabad,West Bengal,832232
+329,130,2025-09-05,Shipped,Madurai,Delhi,258627
+330,114,2025-01-27,Shipped,Agra,Delhi,270782
+331,24,2025-08-02,Delivered,Rajkot,Tamil Nadu,456731
+332,122,2025-09-10,Delivered,Allahabad,Tamil Nadu,286120
+333,54,2025-04-20,Delivered,Bhopal,Tamil Nadu,251321
+334,135,2025-02-10,Cancelled,Coimbatore,Delhi,102327
+335,94,2025-05-10,Delivered,Jaipur,Delhi,544496
+336,123,2025-01-27,Delivered,Indore,West Bengal,129160
+337,126,2025-04-14,Delivered,Ludhiana,Tamil Nadu,254703
+338,156,2025-01-07,Shipped,Nashik,Maharashtra,494785
+339,109,2025-08-13,Shipped,Gwalior,West Bengal,791343
+340,188,2025-05-12,Cancelled,Raipur,West Bengal,907169
+341,36,2025-10-14,Delivered,Nagpur,Maharashtra,551116
+342,174,2025-05-27,Delivered,Jaipur,Karnataka,882539
+343,35,2025-01-26,Delivered,Gwalior,West Bengal,450980
+344,168,2024-12-13,Delivered,Jodhpur,Tamil Nadu,676227
+345,35,2025-08-05,Delivered,Bangalore,West Bengal,607255
+346,137,2025-09-18,Delivered,Kanpur,Tamil Nadu,135511
+347,55,2025-08-09,Delivered,Visakhapatnam,Maharashtra,748137
+348,123,2025-06-19,Delivered,Ahmedabad,Delhi,201738
+349,180,2025-06-06,Delivered,Agra,Maharashtra,731319
+350,46,2025-11-10,Processing,Indore,Maharashtra,114082
+351,94,2025-06-19,Cancelled,Ahmedabad,Delhi,323020
+352,92,2025-03-16,Delivered,Madurai,Delhi,223837
+353,123,2025-02-18,Delivered,Chennai,West Bengal,282453
+354,46,2025-07-18,Shipped,Nagpur,Maharashtra,199752
+355,5,2025-02-25,Shipped,Coimbatore,Karnataka,300760
+356,189,2025-04-05,Shipped,Jabalpur,Tamil Nadu,995504
+357,48,2025-01-13,Delivered,Nashik,Delhi,963512
+358,187,2025-04-13,Delivered,Surat,West Bengal,459020
+359,56,2025-09-05,Delivered,Surat,Karnataka,992718
+360,151,2025-04-06,Delivered,Guwahati,Maharashtra,501190
+361,75,2025-03-24,Delivered,Bangalore,Tamil Nadu,753173
+362,160,2025-07-04,Processing,Jodhpur,Tamil Nadu,255538
+363,48,2025-05-20,Returned,Guwahati,Karnataka,865423
+364,160,2025-06-06,Cancelled,Jabalpur,Maharashtra,603039
+365,121,2025-05-14,Delivered,Mumbai,Maharashtra,907886
+366,153,2024-12-27,Shipped,Gwalior,Karnataka,154352
+367,52,2025-09-21,Returned,Meerut,Karnataka,970206
+368,84,2024-11-20,Cancelled,Mumbai,Delhi,801480
+369,138,2025-09-26,Shipped,Delhi,West Bengal,778179
+370,129,2024-12-12,Cancelled,Jaipur,Maharashtra,869224
+371,51,2025-07-09,Cancelled,Kanpur,West Bengal,789782
+372,138,2025-08-24,Delivered,Thane,Maharashtra,877097
+373,94,2025-04-28,Delivered,Bhopal,Karnataka,930677
+374,85,2025-07-10,Delivered,Madurai,West Bengal,848483
+375,91,2025-09-15,Delivered,Bhopal,Delhi,612607
+376,58,2024-12-10,Delivered,Indore,Delhi,440846
+377,163,2025-03-19,Delivered,Hyderabad,Delhi,267373
+378,6,2025-02-01,Delivered,Mumbai,West Bengal,994888
+379,27,2025-04-22,Processing,Hyderabad,Karnataka,601506
+380,187,2025-10-29,Returned,Jaipur,Karnataka,893792
+381,95,2025-04-10,Delivered,Jabalpur,Karnataka,873292
+382,146,2025-07-19,Cancelled,Amritsar,Delhi,961927
+383,36,2025-01-19,Shipped,Gwalior,Karnataka,771562
+384,147,2025-10-30,Delivered,Patna,Delhi,655476
+385,199,2024-12-08,Delivered,Pune,Delhi,438530
+386,105,2025-01-25,Delivered,Ludhiana,Maharashtra,600800
+387,195,2025-02-27,Delivered,Ludhiana,Maharashtra,637223
+388,200,2025-06-07,Processing,Vadodara,Delhi,407044
+389,26,2025-04-06,Delivered,Faridabad,Delhi,334009
+390,38,2025-03-16,Cancelled,Jodhpur,West Bengal,504319
+391,151,2025-07-13,Shipped,Lucknow,Tamil Nadu,120020
+392,123,2025-10-31,Delivered,Faridabad,Tamil Nadu,453530
+393,14,2025-06-30,Cancelled,Jaipur,Karnataka,939017
+394,70,2025-07-05,Delivered,Bangalore,West Bengal,782566
+395,54,2025-05-12,Shipped,Hyderabad,Karnataka,660003
+396,134,2025-10-08,Shipped,Varanasi,Tamil Nadu,654540
+397,177,2025-03-21,Delivered,Srinagar,Tamil Nadu,851577
+398,116,2025-07-23,Delivered,Pune,Tamil Nadu,937619
+399,30,2025-01-12,Delivered,Indore,Karnataka,102218
+400,17,2025-01-12,Delivered,Visakhapatnam,Karnataka,691453
+401,194,2025-06-29,Shipped,Ghaziabad,Karnataka,623919
+402,160,2025-04-05,Processing,Varanasi,Delhi,840920
+403,137,2025-08-31,Cancelled,Rajkot,Maharashtra,978834
+404,199,2025-06-08,Shipped,Ludhiana,Delhi,387432
+405,27,2025-04-15,Delivered,Gwalior,Karnataka,315981
+406,184,2025-10-04,Cancelled,Vadodara,West Bengal,785943
+407,71,2025-06-10,Delivered,Amritsar,Tamil Nadu,547283
+408,43,2025-09-09,Processing,Allahabad,Maharashtra,862373
+409,6,2025-05-27,Delivered,Thane,Maharashtra,753062
+410,133,2024-11-26,Delivered,Varanasi,Delhi,261609
+411,158,2025-07-29,Shipped,Pune,Karnataka,825692
+412,70,2025-04-02,Pending,Rajkot,Karnataka,803146
+413,66,2024-11-27,Delivered,Srinagar,Maharashtra,895051
+414,108,2024-12-29,Delivered,Gwalior,Maharashtra,403191
+415,193,2025-10-30,Delivered,Ahmedabad,West Bengal,464912
+416,3,2025-03-10,Delivered,Jaipur,Tamil Nadu,565670
+417,21,2025-03-15,Shipped,Nagpur,Tamil Nadu,570746
+418,124,2024-11-27,Shipped,Ahmedabad,Tamil Nadu,294765
+419,28,2025-08-19,Cancelled,Rajkot,Delhi,245963
+420,148,2025-01-13,Processing,Chandigarh,Maharashtra,371169
+421,133,2025-10-14,Delivered,Thane,Tamil Nadu,408986
+422,74,2025-10-14,Delivered,Chandigarh,West Bengal,965972
+423,177,2025-02-10,Delivered,Jaipur,Delhi,708055
+424,88,2025-06-10,Delivered,Ghaziabad,Tamil Nadu,834112
+425,8,2025-07-16,Shipped,Ludhiana,Tamil Nadu,847365
+426,190,2025-05-09,Pending,Meerut,Delhi,467001
+427,85,2024-11-16,Processing,Faridabad,Tamil Nadu,222764
+428,95,2025-08-17,Delivered,Patna,West Bengal,504819
+429,4,2025-03-04,Delivered,Lucknow,Tamil Nadu,468923
+430,132,2025-04-16,Delivered,Srinagar,Tamil Nadu,178947
+431,27,2025-01-17,Delivered,Coimbatore,Karnataka,337720
+432,145,2025-03-15,Returned,Meerut,Tamil Nadu,302147
+433,85,2025-08-04,Delivered,Agra,Karnataka,752926
+434,59,2025-08-13,Delivered,Chennai,West Bengal,783831
+435,167,2025-08-22,Shipped,Nashik,Maharashtra,414540
+436,39,2025-06-26,Delivered,Kanpur,Maharashtra,746719
+437,102,2025-08-08,Delivered,Guwahati,Tamil Nadu,830297
+438,46,2024-12-29,Delivered,Varanasi,Delhi,784886
+439,83,2025-08-06,Delivered,Allahabad,Delhi,925768
+440,190,2025-07-20,Delivered,Meerut,Tamil Nadu,649871
+441,158,2025-07-11,Shipped,Nashik,Maharashtra,215939
+442,112,2025-08-02,Delivered,Mumbai,Tamil Nadu,174871
+443,111,2025-07-30,Shipped,Delhi,Maharashtra,469351
+444,13,2025-06-14,Cancelled,Patna,Tamil Nadu,594661
+445,30,2025-07-15,Delivered,Guwahati,Maharashtra,708794
+446,132,2025-01-19,Pending,Mumbai,Maharashtra,834061
+447,138,2025-10-13,Delivered,Jaipur,Karnataka,271676
+448,119,2025-03-29,Delivered,Patna,Delhi,151018
+449,157,2025-03-19,Delivered,Guwahati,Maharashtra,652007
+450,101,2025-03-27,Delivered,Bhopal,Delhi,792604
+451,155,2025-05-20,Delivered,Hyderabad,Karnataka,731985
+452,81,2025-06-28,Delivered,Hyderabad,Tamil Nadu,962152
+453,182,2025-01-07,Shipped,Bangalore,Delhi,419849
+454,89,2025-05-17,Shipped,Visakhapatnam,Karnataka,493704
+455,36,2025-01-24,Processing,Jodhpur,Tamil Nadu,834527
+456,101,2025-09-05,Delivered,Jodhpur,Tamil Nadu,214196
+457,163,2025-09-19,Delivered,Thane,Karnataka,107976
+458,32,2024-11-23,Delivered,Patna,Tamil Nadu,416659
+459,18,2025-08-18,Returned,Jabalpur,West Bengal,134858
+460,197,2025-11-01,Shipped,Coimbatore,Karnataka,807509
+461,200,2025-09-13,Delivered,Rajkot,Tamil Nadu,576836
+462,186,2025-06-13,Delivered,Varanasi,Tamil Nadu,740578
+463,4,2025-10-24,Delivered,Jaipur,Delhi,234909
+464,125,2024-12-13,Delivered,Chandigarh,Delhi,603851
+465,16,2025-07-30,Delivered,Jodhpur,Delhi,216105
+466,171,2025-11-04,Delivered,Varanasi,West Bengal,251081
+467,65,2025-02-25,Delivered,Guwahati,Maharashtra,392501
+468,189,2025-11-11,Processing,Vijayawada,Tamil Nadu,779858
+469,96,2025-08-23,Delivered,Hyderabad,Tamil Nadu,733849
+470,38,2025-02-05,Delivered,Chennai,West Bengal,408197
+471,7,2025-04-22,Shipped,Ludhiana,Maharashtra,317896
+472,136,2025-01-17,Delivered,Jaipur,Tamil Nadu,959505
+473,38,2025-02-06,Processing,Pune,Karnataka,809238
+474,44,2025-10-20,Pending,Jodhpur,West Bengal,920975
+475,66,2025-01-05,Pending,Mumbai,Karnataka,689752
+476,184,2024-12-15,Cancelled,Pune,Delhi,639981
+477,51,2024-12-31,Delivered,Nashik,Maharashtra,984281
+478,116,2024-11-15,Delivered,Jabalpur,Maharashtra,570851
+479,21,2025-05-11,Cancelled,Mumbai,Karnataka,150330
+480,39,2025-02-24,Delivered,Faridabad,Karnataka,860433
+481,149,2025-11-10,Delivered,Meerut,West Bengal,419308
+482,87,2025-10-17,Delivered,Hyderabad,West Bengal,891220
+483,113,2025-05-02,Delivered,Bangalore,Delhi,493456
+484,101,2024-12-07,Delivered,Amritsar,Maharashtra,897808
+485,200,2025-04-26,Processing,Kanpur,Tamil Nadu,412974
+486,130,2025-11-11,Delivered,Ghaziabad,Karnataka,529521
+487,6,2025-07-28,Delivered,Agra,Karnataka,288084
+488,82,2025-06-08,Delivered,Pune,Tamil Nadu,619608
+489,161,2025-10-25,Delivered,Srinagar,Delhi,960419
+490,135,2025-06-10,Delivered,Lucknow,Karnataka,834132
+491,32,2025-04-28,Delivered,Jaipur,West Bengal,930673
+492,50,2025-06-06,Shipped,Jabalpur,Delhi,521925
+493,97,2025-06-05,Cancelled,Pune,Karnataka,361286
+494,92,2025-05-22,Delivered,Faridabad,Karnataka,452598
+495,156,2025-09-26,Returned,Chennai,Delhi,569614
+496,6,2025-10-06,Processing,Mumbai,Karnataka,638394
+497,89,2025-10-19,Cancelled,Patna,Karnataka,950620
+498,81,2025-10-30,Delivered,Ludhiana,Maharashtra,492247
+499,199,2025-10-29,Shipped,Pune,Karnataka,838317
+500,30,2024-12-28,Processing,Surat,Maharashtra,570345
