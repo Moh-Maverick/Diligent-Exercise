@@ -1,5 +1,7 @@
 # A-SDLC Exercise - Ecommerce Data Pipeline
 
+**Student:** Mohit R (SRN: R22EK044) • Reva University • mohit.radkrishnan@gmail.com • +91 9019776340
+
 ## Context
 
 This project was completed as part of a **guest lecture on Agentic SDLC (A-SDLC)** conducted by the **Diligent team**. The exercise demonstrates the use of Cursor IDE for developing a complete data pipeline using AI-assisted development.
